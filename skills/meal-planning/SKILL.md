@@ -37,6 +37,7 @@ The shopping list is read-only here. Checking off, adding or generating items ha
 - A change to a saved meal shows everywhere it is planned. A change to one calendar entry does not affect the saved meal.
 - Use the calendar unless the user asks for the weekly template.
 - To move an entry, use `date` for one on the calendar and `dayOfWeek` for one in the weekly template. A template change affects every week that follows the template, so say so.
+- When a recipe comes from a web page, put its address in `sourceUrl`, not in the instructions.
 - When saving a recipe from a page that is already open, include its main photo if a direct HTTPS image address is readily available, and otherwise save it without one. Only look for another image if the user asks.
 - For Any-day meals, pass any date in the week. The result gives the `weekStart` used. If the user's week starts on another day, pass `weekStartsOn`.
 - Use a new `requestId` for each change. Reuse one only to retry the identical request after an unclear failure.
