@@ -24,6 +24,8 @@ Try asking:
 2. Sign in to Meal Planner in your browser.
 3. Choose a planner, and choose **Read-only** or **Read and write**.
 
+The connection works in Claude on the web, desktop and phone. Signing in from Claude Code is not supported yet.
+
 You need a Meal Planner: Family Sync account. Your role in the planner still applies: some members can add to the plan but cannot change or delete meals. To change or remove access later, open **Settings > AI connections** in Meal Planner.
 
 ## Your data
