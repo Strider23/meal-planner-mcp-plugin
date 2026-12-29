@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "meal-planner": {
+      "type": "http",
+      "url": "https://oufldfehjvgakgfobdkh.supabase.co/functions/v1/family-planner-mcp"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "meal-planner-family-sync",
+  "displayName": "Meal Planner: Family Sync",
+  "version": "0.2.0",
+  "description": "Plan meals, manage saved recipes and Any-day meals, and read your shopping list in your connected Family Sync planner.",
+  "author": {
+    "name": "Little Map Labs",
+    "url": "https://littlemaplabs.com/"
+  },
+  "homepage": "https://mealplanner.littlemaplabs.com/",
+  "documentationUrl": "https://littlemaplabs.com/meal-planner/support/",
+  "supportUrl": "https://littlemaplabs.com/meal-planner/support/",
+  "privacyPolicyUrl": "https://mealplanner.littlemaplabs.com/privacy.html",
+  "termsOfServiceUrl": "https://mealplanner.littlemaplabs.com/terms.html",
+  "icon": "./assets/icon.png"
+}
