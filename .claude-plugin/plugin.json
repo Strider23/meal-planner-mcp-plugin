@@ -1,7 +1,7 @@
 {
   "name": "meal-planner-family-sync",
   "displayName": "Meal Planner: Family Sync",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "description": "Plan meals, manage saved recipes and Any-day meals, and read your shopping list in your connected Family Sync planner.",
   "author": {
     "name": "Little Map Labs",

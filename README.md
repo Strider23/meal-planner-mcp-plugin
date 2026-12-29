@@ -6,10 +6,10 @@ Plan meals with your household from a Claude conversation. This plugin connects 
 
 - See what is planned for any dates, with your calendar, weekly template and Any-day meals kept apart.
 - Find saved recipes, save new ones, and change any part of a saved meal, such as its ingredients, servings, tags or photo.
-- Schedule meals on the calendar or weekly template, and move or change calendar entries.
+- Schedule meals on the calendar or weekly template, and move, change or remove what is already there.
 - Add meals to a week without choosing a day.
 - Read your shopping list, including what is already checked off.
-- Delete planned meals, Any-day meals or saved meals. Claude shows you what will be removed and asks first.
+- Delete planned meals from the calendar or weekly template, Any-day meals or saved meals. Claude shows you what will be removed and asks first.
 
 Try asking:
 

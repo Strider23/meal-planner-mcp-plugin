@@ -15,11 +15,11 @@ description: Use when someone asks about their Family Sync meal planner, includi
 | Save a new recipe | `add_recipe` |
 | Change a saved meal (name, category, recipe, times, calories, tags, favorite, link, photo) | `update_meal` |
 | Plan a saved meal on a day | `schedule_meal` |
-| Move or change a calendar entry | `edit_planned_meal` |
+| Move or change a calendar or weekly template entry | `edit_planned_meal` |
 | Plan a saved meal for a week without a day | `add_any_day_meal` |
 | Remove something | `delete_planned_meal`, `delete_any_day_meal` or `delete_meal` |
 
-The shopping list is read-only here. Checking off, adding or generating items happens in the Meal Planner app, and so does changing entries already in the weekly template.
+The shopping list is read-only here. Checking off, adding or generating items happens in the Meal Planner app.
 
 ## Read
 
@@ -36,6 +36,7 @@ The shopping list is read-only here. Checking off, adding or generating items ha
 - `ingredients` and `tags` replace the whole list. Read the meal first, then send every entry that should remain together with the change.
 - A change to a saved meal shows everywhere it is planned. A change to one calendar entry does not affect the saved meal.
 - Use the calendar unless the user asks for the weekly template.
+- To move an entry, use `date` for one on the calendar and `dayOfWeek` for one in the weekly template. A template change affects every week that follows the template, so say so.
 - When saving a recipe from a page that is already open, include its main photo if a direct HTTPS image address is readily available, and otherwise save it without one. Only look for another image if the user asks.
 - For Any-day meals, pass any date in the week. The result gives the `weekStart` used. If the user's week starts on another day, pass `weekStartsOn`.
 - Use a new `requestId` for each change. Reuse one only to retry the identical request after an unclear failure.
@@ -48,7 +49,7 @@ Every deletion takes two calls, with the user's answer in between.
 2. Show the user what the preview says will be removed, and ask them to confirm. The original request to delete does not count, because they have not seen the preview yet.
 3. Only after they agree, call the tool again with a new `requestId` and that `confirmationToken`. If the planner changed in the meantime, the token is refused: get a new preview and ask again.
 
-Choose the smallest deletion that fits. "Take the chili off Tuesday" means `delete_planned_meal` or `delete_any_day_meal`, and the saved meal stays. `delete_meal` permanently removes the meal and its recipe from the library, plus every calendar, template and Any-day entry that uses it. List those entries when you ask. If it is unclear which the user means, ask. Confirm several deletions one preview at a time, or show all the previews together and get a clear yes for all of them.
+Choose the smallest deletion that fits. "Take the chili off Tuesday" means `delete_planned_meal` or `delete_any_day_meal`, and the saved meal stays. `delete_meal` permanently removes the meal and its recipe from the library, plus every calendar, template and Any-day entry that uses it. List those entries when you ask. If it is unclear which the user means, ask. For "clear Friday", check whether the user means the calendar or the weekly template, then get a preview for each entry. Confirm several deletions one preview at a time, or show all the previews together and get a clear yes for all of them.
 
 ## Afterwards
 
